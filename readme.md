@@ -76,7 +76,7 @@ Select **Continue** if administrator permission is requested.
 
 ---
 
-## Step 4 — Copy Additional Library Files
+## Step 4 — Copy 32-bit Library Files
 
 Navigate to:
 
